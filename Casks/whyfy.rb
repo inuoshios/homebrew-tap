@@ -1,6 +1,6 @@
 cask "whyfy" do
-  version "1.0.4"
-  sha256 "4d877c3a5704b32ae79e8beb3d5c7be5bebcb1c3a718eefc5733f35ca66980da"
+  version "1.0.5"
+  sha256 "4bcbaa9ad3d2e6c6f6b6d2a55f311a5baf9b0458fdd1ad0e802d67572ec66862"
 
   url "https://github.com/inuoshios/whyfy/releases/download/v#{version}/Whyfy-#{version}-macos-arm64.dmg"
   name "Whyfy"
